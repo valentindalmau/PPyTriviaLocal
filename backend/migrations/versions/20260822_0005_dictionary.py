@@ -1,0 +1,25 @@
+"""Add versioned dictionary corpus and per-sense progress."""
+import sqlalchemy as sa
+from alembic import op
+
+revision = "20260822_0005"
+down_revision = "20260725_0004"
+branch_labels = None
+depends_on = None
+
+def upgrade() -> None:
+    # Permite reanudar una migración interrumpida sin volver a crear el esquema.
+    if "dictionary_datasets" in set(sa.inspect(op.get_bind()).get_table_names()):
+        return
+    op.create_table("dictionary_datasets", sa.Column("id", sa.String(36), primary_key=True), sa.Column("provider", sa.String(80), nullable=False), sa.Column("edition", sa.String(40), nullable=False), sa.Column("release", sa.String(80), nullable=False), sa.Column("snapshot_date", sa.DateTime(timezone=True), nullable=False), sa.Column("expected_entry_count", sa.Integer, nullable=False, server_default="0"), sa.Column("actual_entry_count", sa.Integer, nullable=False, server_default="0"), sa.Column("actual_sense_count", sa.Integer, nullable=False, server_default="0"), sa.Column("source_metadata", sa.JSON, nullable=False, server_default="{}"), sa.Column("parser_version", sa.String(40), nullable=False, server_default="1"), sa.Column("license_notes", sa.Text, nullable=False, server_default=""), sa.Column("status", sa.String(20), nullable=False, server_default="importing"), sa.Column("content_hash", sa.String(64)), sa.Column("created_at", sa.DateTime(timezone=True), nullable=False), sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False))
+    op.create_table("dictionary_entries", sa.Column("id", sa.String(36), primary_key=True), sa.Column("dataset_id", sa.String(36), sa.ForeignKey("dictionary_datasets.id", ondelete="CASCADE"), nullable=False), sa.Column("external_id", sa.String(160)), sa.Column("lemma", sa.String(240), nullable=False), sa.Column("normalized_lemma", sa.String(240), nullable=False), sa.Column("display_headword", sa.String(240), nullable=False), sa.Column("homograph_number", sa.Integer), sa.Column("part_of_speech", sa.String(120)), sa.Column("etymology", sa.Text), sa.Column("variants", sa.JSON, nullable=False, server_default="[]"), sa.Column("source_url", sa.Text), sa.Column("source_order", sa.Integer, nullable=False, server_default="0"), sa.Column("raw_cache_key", sa.String(64)), sa.Column("content_hash", sa.String(64)), sa.Column("active", sa.Boolean, nullable=False, server_default=sa.true()), sa.UniqueConstraint("dataset_id", "external_id"))
+    op.create_index("ix_dictionary_entry_lemma", "dictionary_entries", ["dataset_id", "normalized_lemma"])
+    op.create_table("dictionary_senses", sa.Column("id", sa.String(36), primary_key=True), sa.Column("entry_id", sa.String(36), sa.ForeignKey("dictionary_entries.id", ondelete="CASCADE"), nullable=False), sa.Column("external_id", sa.String(160)), sa.Column("sense_number", sa.String(40)), sa.Column("parent_sense_id", sa.String(36), sa.ForeignKey("dictionary_senses.id")), sa.Column("definition", sa.Text, nullable=False), sa.Column("display_definition", sa.Text, nullable=False), sa.Column("part_of_speech", sa.String(120)), sa.Column("usage_labels", sa.JSON, nullable=False, server_default="[]"), sa.Column("geographic_labels", sa.JSON, nullable=False, server_default="[]"), sa.Column("domain_labels", sa.JSON, nullable=False, server_default="[]"), sa.Column("examples", sa.JSON, nullable=False, server_default="[]"), sa.Column("cross_references", sa.JSON, nullable=False, server_default="[]"), sa.Column("source_order", sa.Integer, nullable=False, server_default="0"), sa.Column("is_complex_form", sa.Boolean, nullable=False, server_default=sa.false()), sa.Column("complex_form", sa.String(240)), sa.Column("content_hash", sa.String(64)), sa.Column("active", sa.Boolean, nullable=False, server_default=sa.true()))
+    for name, fk in [("dictionary_entry_progress", "dictionary_entries.id"), ("dictionary_sense_progress", "dictionary_senses.id")]:
+        cols = [sa.Column("entry_id" if "entry" in name else "sense_id", sa.String(36), sa.ForeignKey(fk, ondelete="CASCADE"), primary_key=True)]
+        if "entry" in name: cols += [sa.Column("study_exposures", sa.Integer, server_default="0", nullable=False), sa.Column("simple_correct", sa.Integer, server_default="0", nullable=False), sa.Column("simple_correct_days", sa.JSON, server_default="[]", nullable=False), sa.Column("status", sa.String(24), server_default="no_visto", nullable=False), sa.Column("last_studied_at", sa.DateTime(timezone=True))]
+        else: cols += [sa.Column("presented", sa.Integer, server_default="0", nullable=False), sa.Column("correct", sa.Integer, server_default="0", nullable=False), sa.Column("failures", sa.Integer, server_default="0", nullable=False), sa.Column("pending_relearning", sa.Boolean, server_default=sa.false(), nullable=False), sa.Column("last_answered_at", sa.DateTime(timezone=True)), sa.Column("fsrs_state", sa.Text, server_default="new", nullable=False), sa.Column("due_at", sa.DateTime(timezone=True))]
+        op.create_table(name, *cols)
+
+def downgrade() -> None:
+    for t in ("dictionary_sense_progress", "dictionary_entry_progress", "dictionary_senses", "dictionary_entries", "dictionary_datasets"): op.drop_table(t)

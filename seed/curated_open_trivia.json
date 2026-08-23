@@ -1,0 +1,1928 @@
+{
+  "source": "https://opentdb.com/",
+  "license": "CC BY-SA 4.0",
+  "editorial_policy": "Lista blanca revisada manualmente.",
+  "items": [
+    {
+      "id": "opentdb-25-126",
+      "question_en": "Who painted the painting \"Nighthawks\"?",
+      "answer_en": "Edward Hopper",
+      "incorrect_en": [
+        "Johannes Vermeer",
+        "Vincent van Gogh",
+        "Salvador Dali"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Quién pintó la obra Nighthawks, también conocida en español como Noctámbulos?",
+      "answer_es": "Edward Hopper",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-127",
+      "question_en": "Paul Gauguin moved to which country in 1895?",
+      "answer_en": "Tahiti",
+      "incorrect_en": [
+        "France",
+        "Atuona",
+        "Lithuania"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿A qué isla de la Polinesia regresó Paul Gauguin en 1895?",
+      "answer_es": "Tahití",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-128",
+      "question_en": "Who painted \"The Scream\"?",
+      "answer_en": "Edvard Munch",
+      "incorrect_en": [
+        "Vincent Van Gogh",
+        "Picasso",
+        "Henri Matisse"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Quién pintó El grito?",
+      "answer_es": "Edvard Munch",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-129",
+      "question_en": "Who painted the epic mural Guernica?",
+      "answer_en": "Pablo Picasso",
+      "incorrect_en": [
+        "Francisco Goya",
+        "Leonardo da Vinci",
+        "Henri Matisse"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Quién pintó Guernica?",
+      "answer_es": "Pablo Picasso",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-131",
+      "question_en": "What nationality was the famous artist Van Gogh?",
+      "answer_en": "Dutch",
+      "incorrect_en": [
+        "French",
+        "Russian",
+        "Polish"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿De qué nacionalidad era Vincent van Gogh?",
+      "answer_es": "neerlandés",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-132",
+      "question_en": "What French sculptor designed the Statue of Liberty?",
+      "answer_en": "Frédéric Auguste Bartholdi",
+      "incorrect_en": [
+        "Jean-Léon Gérôme",
+        "Auguste Rodin",
+        "Henri Matisse"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Qué escultor francés diseñó la Estatua de la Libertad?",
+      "answer_es": "Frédéric Auguste Bartholdi",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-133",
+      "question_en": "Who painted \"The Starry Night\"?",
+      "answer_en": "Vincent van Gogh",
+      "incorrect_en": [
+        "Edvard Munch",
+        "Pablo Picasso",
+        "Claude Monet"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Quién pintó La noche estrellada?",
+      "answer_es": "Vincent van Gogh",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-134",
+      "question_en": "When was Salvador Dali's painting, \"The Persistence of Memory,\" completed?",
+      "answer_en": "1931",
+      "incorrect_en": [
+        "1932",
+        "1929",
+        "1934"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿En qué año terminó Salvador Dalí La persistencia de la memoria?",
+      "answer_es": "1931",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-135",
+      "question_en": "What was the first successful and commercially viable photographic technique?",
+      "answer_en": "The Daguerreotype",
+      "incorrect_en": [
+        "Collodion process",
+        "The Turin Shroud",
+        "Kodachrome film"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Cómo se llamó el primer procedimiento fotográfico comercialmente viable?",
+      "answer_es": "daguerrotipo",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-136",
+      "question_en": "Who painted the Sistine Chapel?",
+      "answer_en": "Michelangelo",
+      "incorrect_en": [
+        "Leonardo da Vinci",
+        "Pablo Picasso",
+        "Raphael"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Quién pintó la bóveda de la Capilla Sixtina?",
+      "answer_es": "Miguel Ángel",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-137",
+      "question_en": "Which artist painted the late 15th century mural 'The Last Supper'?",
+      "answer_en": "Leonardo da Vinci",
+      "incorrect_en": [
+        "Piero della Francesca",
+        "Paolo Uccello",
+        "Luca Pacioli"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Qué artista pintó La última cena a fines del siglo XV?",
+      "answer_es": "Leonardo da Vinci",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-138",
+      "question_en": "What is a fundamental element of the Gothic style of architecture?",
+      "answer_en": "pointed arch",
+      "incorrect_en": [
+        "coffered ceilings",
+        "façades surmounted by a pediment",
+        "internal frescoes"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Qué tipo de arco es un elemento característico de la arquitectura gótica?",
+      "answer_es": "arco apuntado",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-139",
+      "question_en": "Which artist is famous for cutting off his ear?",
+      "answer_en": "Vincent van Gogh",
+      "incorrect_en": [
+        "Salvador Dali",
+        "Rembrandt",
+        "Michelangelo"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿Qué pintor es célebre por haberse mutilado una oreja?",
+      "answer_es": "Vincent van Gogh",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-25-140",
+      "question_en": "The painting \"The Starry Night\" by Vincent van Gogh was part of which art movement?",
+      "answer_en": "Post-Impressionism",
+      "incorrect_en": [
+        "Romanticism",
+        "Neoclassical",
+        "Impressionism"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "arte",
+      "subcategory": "arte",
+      "keep": true,
+      "question_es": "¿A qué movimiento artístico se adscribe La noche estrellada de Van Gogh?",
+      "answer_es": "posimpresionismo",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-24",
+      "question_en": "What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?",
+      "answer_en": "Cardiopulmonary resuscitation",
+      "incorrect_en": [
+        "Chronic pain relief",
+        "Cancer pain release",
+        "Contraceptive prevalence rate"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿Qué significan en español las siglas RCP, aplicadas a una emergencia cardíaca?",
+      "answer_es": "reanimación cardiopulmonar",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-25",
+      "question_en": "How many types of quarks are there in the standard model of physics?",
+      "answer_en": "6",
+      "incorrect_en": [
+        "2",
+        "3",
+        "4"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿Cuántos sabores de quarks reconoce el modelo estándar de la física de partículas?",
+      "answer_es": "seis",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-26",
+      "question_en": "What is the standard SI unit for mass?",
+      "answer_en": "Kilogram",
+      "incorrect_en": [
+        "Tonne",
+        "Pound",
+        "Gram"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿Cuál es la unidad básica de masa del Sistema Internacional?",
+      "answer_es": "kilogramo",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-27",
+      "question_en": "What is the common name of the chemical compound \"dihydrogen monoxide\"?",
+      "answer_en": "Water",
+      "incorrect_en": [
+        "Methane",
+        "Ammonia",
+        "Laughing Gas"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿Cuál es el nombre común del monóxido de dihidrógeno?",
+      "answer_es": "agua",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-30",
+      "question_en": "The word \"science\" stems from the word \"scire\" meaning what?",
+      "answer_en": "To know",
+      "incorrect_en": [
+        "To measure",
+        "To live",
+        "To count"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿Qué significa el verbo latino scire, del que procede la palabra ciencia?",
+      "answer_es": "saber",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-31",
+      "question_en": "What common name is given to the medial condition, tibial stress syndrome (MTSS)?",
+      "answer_en": "Shin Splints",
+      "incorrect_en": [
+        "Tennis Elbow",
+        "Carpal Tunnel",
+        "Housemaid's Knee"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿Con qué nombre común se conoce el síndrome de estrés tibial medial?",
+      "answer_es": "periostitis tibial",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-32",
+      "question_en": "What is the unit of electrical inductance?",
+      "answer_en": "Henry",
+      "incorrect_en": [
+        "Weber",
+        "Coulomb",
+        "Mho"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿Cuál es la unidad de inductancia eléctrica en el Sistema Internacional?",
+      "answer_es": "henrio",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-33",
+      "question_en": "At what temperature does water boil?",
+      "answer_en": "212°F",
+      "incorrect_en": [
+        "200°F",
+        "181°F",
+        "178°F"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿A qué temperatura hierve el agua al nivel del mar, medida en grados Fahrenheit?",
+      "answer_es": "212 °F",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-17-34",
+      "question_en": "What causes Lyme disease?",
+      "answer_en": "A bacteria",
+      "incorrect_en": [
+        "A virus",
+        "A parasitic worm",
+        "An amoeba"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "ciencias_naturales",
+      "keep": true,
+      "question_es": "¿Qué tipo de agente infeccioso causa la enfermedad de Lyme?",
+      "answer_es": "una bacteria",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-47",
+      "question_en": "The French mathematician Évariste Galois is primarily known for his work in which?",
+      "answer_en": "Galois Theory",
+      "incorrect_en": [
+        "Galois' Continued Fractions",
+        "Galois' Method for PDE's",
+        "Abelian Integration"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿Por qué teoría matemática es conocido principalmente Évariste Galois?",
+      "answer_es": "teoría de Galois",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-48",
+      "question_en": "How many sides does a Möbius strip have?",
+      "answer_en": "1",
+      "incorrect_en": [
+        "2",
+        "3",
+        "4"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿Cuántas caras tiene una banda de Möbius?",
+      "answer_es": "una",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-49",
+      "question_en": "In the complex plane, multiplying a given function by i rotates it anti-clockwise by how many degrees?",
+      "answer_en": "90",
+      "incorrect_en": [
+        "180",
+        "270",
+        "0"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "En el plano complejo, ¿cuántos grados gira un número al multiplicarlo por i?",
+      "answer_es": "90 grados",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-50",
+      "question_en": "What is the derivative of Acceleration with respect to time?",
+      "answer_en": "Jerk",
+      "incorrect_en": [
+        "Shift",
+        "Bump",
+        "Slide"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿Cómo se llama la derivada de la aceleración respecto del tiempo?",
+      "answer_es": "sobreaceleración",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-51",
+      "question_en": "How many zeros are there in a googol?",
+      "answer_en": "100",
+      "incorrect_en": [
+        "10",
+        "1,000",
+        "1,000,000"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿Cuántos ceros tiene un gúgol?",
+      "answer_es": "cien",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-52",
+      "question_en": "What type of angle is greater than 90°?",
+      "answer_en": "Obtuse",
+      "incorrect_en": [
+        "Acute",
+        "Right",
+        "Straight"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿Cómo se llama un ángulo mayor de 90 grados y menor de 180?",
+      "answer_es": "obtuso",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-53",
+      "question_en": "What is the smallest number that can be expressed as the sum of two positive cubes in two different ways?",
+      "answer_en": "1729",
+      "incorrect_en": [
+        "91",
+        "561",
+        "4104"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿Cuál es el menor número expresable como suma de dos cubos positivos de dos maneras distintas?",
+      "answer_es": "1729",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-54",
+      "question_en": "Who proved Fermat's Last Theorem?",
+      "answer_en": "Andrew Wiles",
+      "incorrect_en": [
+        "Leonhard Euler",
+        "Carl Friedrich Gauss",
+        "Srinivasa Ramanujan"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿Quién demostró el último teorema de Fermat?",
+      "answer_es": "Andrew Wiles",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-55",
+      "question_en": "The notion of a \"set that contains all sets which do not contain themselves\" is a paradoxical idea attributed to which English philosopher?",
+      "answer_en": "Bertrand Russel",
+      "incorrect_en": [
+        "Francis Bacon",
+        "John Locke",
+        "Alfred North Whitehead"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿A qué filósofo y matemático británico se atribuye la paradoja del conjunto de todos los conjuntos que no se contienen a sí mismos?",
+      "answer_es": "Bertrand Russell",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-57",
+      "question_en": "How many books are in Euclid's Elements of Geometry?",
+      "answer_en": "13",
+      "incorrect_en": [
+        "8",
+        "10",
+        "17"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿En cuántos libros se divide tradicionalmente Elementos de Euclides?",
+      "answer_es": "trece",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-19-58",
+      "question_en": "Integration is the reverse of what mathematical operation?",
+      "answer_en": "Derivation",
+      "incorrect_en": [
+        "Division",
+        "Standard Deviation",
+        "Multiplication"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "matematicas",
+      "keep": true,
+      "question_es": "¿De qué operación matemática es inversa la integración?",
+      "answer_es": "derivación",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-27-141",
+      "question_en": "What is the scientific name of the Budgerigar?",
+      "answer_en": "Melopsittacus undulatus",
+      "incorrect_en": [
+        "Nymphicus hollandicus",
+        "Pyrrhura molinae",
+        "Ara macao"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "animales",
+      "keep": true,
+      "question_es": "¿Cuál es el nombre científico del periquito australiano?",
+      "answer_es": "Melopsittacus undulatus",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-27-144",
+      "question_en": "What type of creature is a Bonobo?",
+      "answer_en": "Ape",
+      "incorrect_en": [
+        "Lion",
+        "Parrot",
+        "Wildcat"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "animales",
+      "keep": true,
+      "question_es": "¿Qué clase de primate es el bonobo?",
+      "answer_es": "un simio",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-27-147",
+      "question_en": "What are rhino's horn made of?",
+      "answer_en": "Keratin",
+      "incorrect_en": [
+        "Bone",
+        "Ivory",
+        "Skin"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "animales",
+      "keep": true,
+      "question_es": "¿De qué proteína están hechos principalmente los cuernos de los rinocerontes?",
+      "answer_es": "queratina",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-27-149",
+      "question_en": "What is the fastest animal?",
+      "answer_en": "Peregrine Falcon",
+      "incorrect_en": [
+        "Golden Eagle",
+        "Cheetah",
+        "Horsefly"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "animales",
+      "keep": true,
+      "question_es": "¿Cuál es el animal más veloz cuando se considera su picado aéreo?",
+      "answer_es": "halcón peregrino",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-27-150",
+      "question_en": "What color/colour is a polar bear's skin?",
+      "answer_en": "Black",
+      "incorrect_en": [
+        "White",
+        "Pink",
+        "Green"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "animales",
+      "keep": true,
+      "question_es": "¿De qué color es la piel del oso polar bajo el pelaje?",
+      "answer_es": "negra",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-27-151",
+      "question_en": "To which biological phylum do all mammals, birds and reptiles belong?",
+      "answer_en": "Chordata",
+      "incorrect_en": [
+        "Echinodermata",
+        "Annelida",
+        "Placazoa"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "ciencia",
+      "subcategory": "animales",
+      "keep": true,
+      "question_es": "¿A qué filo biológico pertenecen los mamíferos, las aves y los reptiles?",
+      "answer_es": "cordados",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-27-152",
+      "question_en": "What is the scientific name of the Common Chimpanzee?",
+      "answer_en": "Pan troglodytes",
+      "incorrect_en": [
+        "Gorilla gorilla",
+        "Pan paniscus",
+        "Panthera leo"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "ciencia",
+      "subcategory": "animales",
+      "keep": true,
+      "question_es": "¿Cuál es el nombre científico del chimpancé común?",
+      "answer_es": "Pan troglodytes",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-3",
+      "question_en": "When was the Declaration of Independence approved by the Second Continental Congress?",
+      "answer_en": "July 4, 1776",
+      "incorrect_en": [
+        "May 4, 1776",
+        "June 4, 1776",
+        "July 2, 1776"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿En qué fecha aprobó el Segundo Congreso Continental la Declaración de Independencia de Estados Unidos?",
+      "answer_es": "4 de julio de 1776",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-4",
+      "question_en": "What Latin phrase roughly translates to \"seize the day\"?",
+      "answer_en": "Carpe diem",
+      "incorrect_en": [
+        "Memento mori",
+        "Plus ultra",
+        "Sic semper tyrannis"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿Qué locución latina se traduce aproximadamente como «aprovecha el día»?",
+      "answer_es": "carpe diem",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-5",
+      "question_en": "Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?",
+      "answer_en": "I. M. Pei",
+      "incorrect_en": [
+        "Pascale Guédot",
+        "Frank Gehry",
+        "Wang Shu"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿Qué arquitecto diseñó la pirámide de vidrio del Museo del Louvre?",
+      "answer_es": "I. M. Pei",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-6",
+      "question_en": "What do the letters of the fast food chain KFC stand for?",
+      "answer_en": "Kentucky Fried Chicken",
+      "incorrect_en": [
+        "Kentucky Fresh Cheese",
+        "Kibbled Freaky Cow",
+        "Kiwi Food Cut"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿Qué significan las siglas KFC?",
+      "answer_es": "Kentucky Fried Chicken",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-7",
+      "question_en": "A doctor with a PhD is a doctor of what?",
+      "answer_en": "Philosophy",
+      "incorrect_en": [
+        "Psychology",
+        "Phrenology",
+        "Physical Therapy"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿De qué expresión latina procede el título académico PhD?",
+      "answer_es": "Philosophiae Doctor",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-9",
+      "question_en": "What is the romanized Arabic word for \"moon\"?",
+      "answer_en": "Qamar",
+      "incorrect_en": [
+        "Najma",
+        "Kawkab",
+        "Shams"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿Cómo se romaniza habitualmente la palabra árabe que significa luna?",
+      "answer_es": "qamar",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-12",
+      "question_en": "Astraphobia is the irrational fear of what?",
+      "answer_en": "Thunder",
+      "incorrect_en": [
+        "Rain",
+        "Wind",
+        "Snow"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿A qué fenómeno se teme irracionalmente cuando se padece astrafobia?",
+      "answer_es": "truenos y relámpagos",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-13",
+      "question_en": "What is the shape of the toy invented by Hungarian professor Ernő Rubik?",
+      "answer_en": "Cube",
+      "incorrect_en": [
+        "Sphere",
+        "Cylinder",
+        "Pyramid"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿Qué forma geométrica tiene el rompecabezas inventado por Ernő Rubik?",
+      "answer_es": "cubo",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-9-14",
+      "question_en": "Who founded the Khan Academy?",
+      "answer_en": "Sal Khan",
+      "incorrect_en": [
+        "Ben Khan",
+        "Kitt Khan",
+        "Adel Khan"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "cultura_general",
+      "subcategory": "conocimiento_general",
+      "keep": true,
+      "question_es": "¿Quién fundó Khan Academy?",
+      "answer_es": "Sal Khan",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-21-73",
+      "question_en": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?",
+      "answer_en": "7 - 1",
+      "incorrect_en": [
+        "0 - 1",
+        "3 - 4",
+        "16 - 0"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "deportes",
+      "subcategory": "deportes",
+      "keep": true,
+      "question_es": "¿Cuál fue el resultado de la semifinal del Mundial de fútbol de 2014 entre Alemania y Brasil?",
+      "answer_es": "7 a 1",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-21-74",
+      "question_en": "In Formula 1, the Virtual Safety Car was introduced following the fatal crash of which driver?",
+      "answer_en": "Jules Bianchi",
+      "incorrect_en": [
+        "Ayrton Senna",
+        "Ronald Ratzenberger",
+        "Gilles Villeneuve"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "deportes",
+      "subcategory": "deportes",
+      "keep": true,
+      "question_es": "¿Tras el accidente fatal de qué piloto se introdujo el coche de seguridad virtual en la Fórmula 1?",
+      "answer_es": "Jules Bianchi",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-21-75",
+      "question_en": "Who is often called \"the Maestro\" in the men's tennis circuit?",
+      "answer_en": "Roger Federer",
+      "incorrect_en": [
+        "Bill Tilden",
+        "Boris Becker",
+        "Pete Sampras"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "deportes",
+      "subcategory": "deportes",
+      "keep": true,
+      "question_es": "¿A qué tenista se apoda habitualmente «el Maestro»?",
+      "answer_es": "Roger Federer",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-21-76",
+      "question_en": "Which NBA player won Most Valuable Player for the 1999-2000 season?",
+      "answer_en": "Shaquille O'Neal",
+      "incorrect_en": [
+        "Allen Iverson",
+        "Kobe Bryant",
+        "Paul Pierce"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "deportes",
+      "subcategory": "deportes",
+      "keep": true,
+      "question_es": "¿Qué jugador fue elegido MVP de la NBA en la temporada 1999-2000?",
+      "answer_es": "Shaquille O'Neal",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-21-77",
+      "question_en": "Which player \"kung-fu kicked\" a Crystal Palace fan in January 1995?",
+      "answer_en": "Eric Cantona",
+      "incorrect_en": [
+        "David Seamen",
+        "Ashley Cole",
+        "Mark Hughes"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "deportes",
+      "subcategory": "deportes",
+      "keep": true,
+      "question_es": "¿Qué futbolista fue sancionado en 1995 por lanzar una patada a un aficionado del Crystal Palace?",
+      "answer_es": "Eric Cantona",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-21-81",
+      "question_en": "How many times did Martina Navratilova win the Wimbledon Singles Championship?",
+      "answer_en": "Nine",
+      "incorrect_en": [
+        "Ten",
+        "Seven",
+        "Eight"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "deportes",
+      "subcategory": "deportes",
+      "keep": true,
+      "question_es": "¿Cuántas veces ganó Martina Navrátilová el torneo individual de Wimbledon?",
+      "answer_es": "nueve",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-21-82",
+      "question_en": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?",
+      "answer_en": "2009",
+      "incorrect_en": [
+        "2010",
+        "2007",
+        "2006"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "deportes",
+      "subcategory": "deportes",
+      "keep": true,
+      "question_es": "¿En qué año ganó Jenson Button el campeonato mundial de Fórmula 1?",
+      "answer_es": "2009",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-21-84",
+      "question_en": "Which two teams played in Super Bowl XLII?",
+      "answer_en": "The New York Giants & The New England Patriots",
+      "incorrect_en": [
+        "The Green Bay Packers & The Pittsburgh Steelers",
+        "The Philadelphia Eagles & The New England Patriots",
+        "The Seattle Seahawks & The Denver Broncos"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "deportes",
+      "subcategory": "deportes",
+      "keep": true,
+      "question_es": "¿Qué dos equipos disputaron el Super Bowl XLII?",
+      "answer_es": "New York Giants y New England Patriots",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-88",
+      "question_en": "Which city is the biggest in Canada?",
+      "answer_en": "Toronto",
+      "incorrect_en": [
+        "Montreal",
+        "Vancouver",
+        "Ottawa"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Cuál es la ciudad más poblada de Canadá?",
+      "answer_es": "Toronto",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-89",
+      "question_en": "How many stars are featured on New Zealand's flag?",
+      "answer_en": "4",
+      "incorrect_en": [
+        "5",
+        "2",
+        "0"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Cuántas estrellas aparecen en la bandera de Nueva Zelanda?",
+      "answer_es": "cuatro",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-90",
+      "question_en": "What is the largest city and commercial capital of Sri Lanka?",
+      "answer_en": "Colombo",
+      "incorrect_en": [
+        "Moratuwa",
+        "Negombo",
+        "Kandy"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Cuál es la ciudad más poblada y capital comercial de Sri Lanka?",
+      "answer_es": "Colombo",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-91",
+      "question_en": "What is the Capital of the United States?",
+      "answer_en": "Washington, D.C.",
+      "incorrect_en": [
+        "Los Angelas, CA",
+        "New York City, NY",
+        "Houston, TX"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Cuál es la capital de Estados Unidos?",
+      "answer_es": "Washington D. C.",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-93",
+      "question_en": "How many federal states does Germany have?",
+      "answer_en": "16",
+      "incorrect_en": [
+        "13",
+        "32",
+        "25"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Cuántos estados federados tiene Alemania?",
+      "answer_es": "dieciséis",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-94",
+      "question_en": "Which two modern-day countries used to be known as the region of Rhodesia between the 1890s and 1980?",
+      "answer_en": "Zambia & Zimbabwe",
+      "incorrect_en": [
+        "Togo & Benin",
+        "Lesotho & Swaziland",
+        "Rwanda & Burundi"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Qué dos países actuales formaban la región histórica conocida como Rodesia?",
+      "answer_es": "Zambia y Zimbabue",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-95",
+      "question_en": "What is the name of rocky region that spans most of eastern Canada?",
+      "answer_en": "Canadian Shield",
+      "incorrect_en": [
+        "Rocky Mountains",
+        "Appalachian Mountains",
+        "Himalayas"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Cómo se llama la gran región rocosa que ocupa buena parte del este de Canadá?",
+      "answer_es": "Escudo Canadiense",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-96",
+      "question_en": "What is the fifth largest country by area?",
+      "answer_en": "Brazil",
+      "incorrect_en": [
+        "United States",
+        "Australia",
+        "India"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Cuál es el quinto país más extenso del mundo?",
+      "answer_es": "Brasil",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-22-97",
+      "question_en": "What is the capital of Suriname?",
+      "answer_en": "Paramaribo",
+      "incorrect_en": [
+        "Antananarivo",
+        "Tegucigalpa",
+        "Sucre"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "geografia",
+      "subcategory": "geografia",
+      "keep": true,
+      "question_es": "¿Cuál es la capital de Surinam?",
+      "answer_es": "Paramaribo",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-98",
+      "question_en": "What year did World War II end?",
+      "answer_en": "1945",
+      "incorrect_en": [
+        "1943",
+        "1947",
+        "1950"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿En qué año terminó la Segunda Guerra Mundial?",
+      "answer_es": "1945",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-99",
+      "question_en": "What day did the Battle of Gettysburg begin?",
+      "answer_en": "July 1, 1863",
+      "incorrect_en": [
+        "September 17, 1862",
+        "July 21, 1861",
+        "Apr 30, 1863"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿En qué fecha comenzó la batalla de Gettysburg?",
+      "answer_es": "1 de julio de 1863",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-101",
+      "question_en": "What war did George Orwell famously volunteer for and nearly died in?",
+      "answer_en": "Spanish Civil War",
+      "incorrect_en": [
+        "World War I",
+        "World War II",
+        "Russian Civil War"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿En qué guerra combatió como voluntario George Orwell?",
+      "answer_es": "Guerra Civil Española",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-102",
+      "question_en": "In what year was the famous 45 foot tall Hollywood sign first erected?",
+      "answer_en": "1923",
+      "incorrect_en": [
+        "1903",
+        "1913",
+        "1933"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿En qué año se levantó por primera vez el letrero de Hollywood?",
+      "answer_es": "1923",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-103",
+      "question_en": "In which year was Constantinople conquered by the Turks?",
+      "answer_en": "1453",
+      "incorrect_en": [
+        "1435",
+        "1454",
+        "1440"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿En qué año conquistaron Constantinopla los otomanos?",
+      "answer_es": "1453",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-104",
+      "question_en": "During the Spanish Civil War (1936), Francisco Franco fought for which political faction?",
+      "answer_en": "Nationalist Spain",
+      "incorrect_en": [
+        "Republican Spain",
+        "Popular Front",
+        "Papal State"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿En qué bando combatió Francisco Franco durante la Guerra Civil Española?",
+      "answer_es": "bando sublevado",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-105",
+      "question_en": "In which year did the Tokyo Subway Sarin Attack occur?",
+      "answer_en": "1995",
+      "incorrect_en": [
+        "2001",
+        "2011",
+        "1991"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿En qué año ocurrió el atentado con gas sarín en el metro de Tokio?",
+      "answer_es": "1995",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-107",
+      "question_en": "A collection of Sanskrit hymns and verses known as the Vedas are sacred texts in what religion?",
+      "answer_en": "Hinduism",
+      "incorrect_en": [
+        "Judaism",
+        "Islam",
+        "Buddhism"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿De qué religión son textos sagrados los Vedas?",
+      "answer_es": "hinduismo",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-108",
+      "question_en": "Who was the first mammal successfully launched into Earth's orbit?",
+      "answer_en": "Laika, the dog",
+      "incorrect_en": [
+        "Ham, the chimpanzee",
+        "Baker, the monkey",
+        "Belka, the dog"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿Cuál fue el primer mamífero puesto en órbita terrestre?",
+      "answer_es": "la perra Laika",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-109",
+      "question_en": "Who famously coined the phrase \"I think, therefore I am\"?",
+      "answer_en": "Descartes",
+      "incorrect_en": [
+        "Plato",
+        "Aristotle",
+        "Shakespeare"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿Qué filósofo formuló «Pienso, luego existo»?",
+      "answer_es": "René Descartes",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-110",
+      "question_en": "What is the name given to the series of confrontations between the UK and Iceland over North Atlantic fishing rights?",
+      "answer_en": "The Cod Wars",
+      "incorrect_en": [
+        "The Lobster Wars",
+        "The Halibut Wars",
+        "The Mackerel Wars"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿Cómo se llamó la serie de disputas pesqueras entre Islandia y el Reino Unido?",
+      "answer_es": "Guerras del Bacalao",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-23-111",
+      "question_en": "Who was the Prime Minister of the United Kingdom for most of World War II?",
+      "answer_en": "Winston Churchill",
+      "incorrect_en": [
+        "Neville Chamberlain",
+        "Harold Macmillan",
+        "Edward Heath"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "historia",
+      "keep": true,
+      "question_es": "¿Quién fue primer ministro británico durante la mayor parte de la Segunda Guerra Mundial?",
+      "answer_es": "Winston Churchill",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-112",
+      "question_en": "What year did Gerald Ford Become President?",
+      "answer_en": "1974",
+      "incorrect_en": [
+        "1977",
+        "1973",
+        "1969"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿En qué año asumió Gerald Ford la presidencia de Estados Unidos?",
+      "answer_es": "1974",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-113",
+      "question_en": "Which major bank's collapse was notable as one of the causes of the Financal Crisis of 2008?",
+      "answer_en": "Lehman Brothers",
+      "incorrect_en": [
+        "HSBC",
+        "Barclays",
+        "Lloyds"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿La quiebra de qué banco fue un episodio central de la crisis financiera de 2008?",
+      "answer_es": "Lehman Brothers",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-115",
+      "question_en": "Which former US president used \"Let's Make America Great Again\" as his campaign slogan before Donald Trump's campaign?",
+      "answer_en": "Ronald Reagan",
+      "incorrect_en": [
+        "Jimmy Carter",
+        "Gerald Ford",
+        "Richard Nixon"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿Qué presidente estadounidense había usado «Let's Make America Great Again» como lema antes que Donald Trump?",
+      "answer_es": "Ronald Reagan",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-116",
+      "question_en": "The Watergate Scandal occured in what year?",
+      "answer_en": "1972",
+      "incorrect_en": [
+        "1973",
+        "1974",
+        "1971"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿En qué año comenzó el escándalo Watergate con el allanamiento de la sede demócrata?",
+      "answer_es": "1972",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-118",
+      "question_en": "Which city is the seat of government of the Netherlands?",
+      "answer_en": "The Hague",
+      "incorrect_en": [
+        "Amsterdam",
+        "Utrecht",
+        "Rotterdam"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿Qué ciudad es la sede del Gobierno de los Países Bajos?",
+      "answer_es": "La Haya",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-119",
+      "question_en": "What candidate won the 2012 US Presidential Election?",
+      "answer_en": "Barack Obama",
+      "incorrect_en": [
+        "Mitt Romney",
+        "Bob Hope",
+        "Ross Perot"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿Quién ganó las elecciones presidenciales estadounidenses de 2012?",
+      "answer_es": "Barack Obama",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-120",
+      "question_en": "In United States history, how many vice presidents did Franklin D. Roosevelt have during his time in office as president?",
+      "answer_en": "3",
+      "incorrect_en": [
+        "1",
+        "2",
+        "0"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿Cuántos vicepresidentes distintos tuvo Franklin D. Roosevelt durante sus presidencias?",
+      "answer_es": "tres",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-121",
+      "question_en": "Who was the 45th President of the United States?",
+      "answer_en": "Donald Trump",
+      "incorrect_en": [
+        "Barack Obama",
+        "Bill Clinton",
+        "George Bush"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿Quién fue el 45.º presidente de Estados Unidos?",
+      "answer_es": "Donald Trump",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-122",
+      "question_en": "Who succeeded Joseph Stalin as General Secretary of the Communist Party of the Soviet Union?",
+      "answer_en": "Nikita Khrushchev",
+      "incorrect_en": [
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev",
+        "Boris Yeltsin"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿Quién consolidó la sucesión de Stalin como primer secretario del Partido Comunista soviético?",
+      "answer_es": "Nikita Jrushchov",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-123",
+      "question_en": "Who was South Africa's first Black President?",
+      "answer_en": "Nelson Mandela",
+      "incorrect_en": [
+        "Mangosuthu Buthelezi",
+        "Steve Biko",
+        "Bishop Tutu"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿Quién fue el primer presidente negro de Sudáfrica?",
+      "answer_es": "Nelson Mandela",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-24-124",
+      "question_en": "Which former US president was nicknamed \"Teddy\" after he refused to shoot a defenseless black bear?",
+      "answer_en": "Theodore Roosevelt",
+      "incorrect_en": [
+        "Woodrow Wilson",
+        "James F. Fielder",
+        "Andrew Jackson"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "historia",
+      "subcategory": "politica",
+      "keep": true,
+      "question_es": "¿Qué presidente estadounidense dio origen al nombre teddy bear tras negarse a disparar a un oso?",
+      "answer_es": "Theodore Roosevelt",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-10-15",
+      "question_en": "Who wrote the \"A Song of Ice And Fire\" fantasy novel series?",
+      "answer_en": "George R. R. Martin",
+      "incorrect_en": [
+        "George Lucas",
+        "George Orwell",
+        "George Eliot"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "literatura",
+      "subcategory": "libros",
+      "keep": true,
+      "question_es": "¿Quién escribió la saga Canción de hielo y fuego?",
+      "answer_es": "George R. R. Martin",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-10-17",
+      "question_en": "American illustrator and writer Maurice Sendak is most well-known for writing which children's book?",
+      "answer_en": "Where The Wild Things Are",
+      "incorrect_en": [
+        "The Neverending Story",
+        "Charlie and the Chocolate Factory",
+        "The Cat in the Hat"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "literatura",
+      "subcategory": "libros",
+      "keep": true,
+      "question_es": "¿Qué célebre libro infantil escribió e ilustró Maurice Sendak?",
+      "answer_es": "Donde viven los monstruos",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-10-18",
+      "question_en": "Which poet wrote \"The Ballad of Reading Gaol\" whilst imprisoned for being gay?",
+      "answer_en": "Oscar Wilde",
+      "incorrect_en": [
+        "Lord Byron",
+        "William Blake",
+        "Wilfred Owen"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "literatura",
+      "subcategory": "libros",
+      "keep": true,
+      "question_es": "¿Quién escribió La balada de la cárcel de Reading?",
+      "answer_es": "Oscar Wilde",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-10-21",
+      "question_en": "In the novel 1984, written by George Orwell, what is the name of the totalitarian regime that controls Oceania?",
+      "answer_en": "INGSOC",
+      "incorrect_en": [
+        "Neo-Bolshevism",
+        "Obliteration of the Self",
+        "Earth Alliance"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "literatura",
+      "subcategory": "libros",
+      "keep": true,
+      "question_es": "¿Cómo se llama la ideología oficial del régimen de Oceanía en la novela 1984?",
+      "answer_es": "Ingsoc",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-59",
+      "question_en": "Who is the god of war in Polynesian mythology?",
+      "answer_en": "'Oro",
+      "incorrect_en": [
+        "Hina",
+        "Kohara",
+        "Māui"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Quién es el dios de la guerra en la mitología polinesia?",
+      "answer_es": "'Oro",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-60",
+      "question_en": "What mytological creatures have women's faces and vultures' bodies?",
+      "answer_en": "Harpies",
+      "incorrect_en": [
+        "Mermaids",
+        "Nymph",
+        "Lilith"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Qué criaturas mitológicas tienen rostro de mujer y cuerpo de ave rapaz?",
+      "answer_es": "arpías",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-61",
+      "question_en": "Hera is god of...",
+      "answer_en": "Marriage",
+      "incorrect_en": [
+        "Agriculture",
+        "Sea",
+        "War"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿De qué ámbito es diosa Hera en la mitología griega?",
+      "answer_es": "matrimonio",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-63",
+      "question_en": "In Greek mythology, who is the god of wine?",
+      "answer_en": "Dionysus",
+      "incorrect_en": [
+        "Hephaestus",
+        "Demeter",
+        "Apollo"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Quién es el dios del vino en la mitología griega?",
+      "answer_es": "Dioniso",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-64",
+      "question_en": "Which Norse God has a horse named Sleipnir?",
+      "answer_en": "Odin",
+      "incorrect_en": [
+        "Thor",
+        "Frigg",
+        "Balder"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Qué dios nórdico monta al caballo Sleipnir?",
+      "answer_es": "Odín",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-65",
+      "question_en": "Who did Hippomenes defeat in a footrace?",
+      "answer_en": "Atalanta",
+      "incorrect_en": [
+        "Peleus",
+        "Theseus",
+        "Jason"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿A quién venció Hipómenes en una carrera gracias a las manzanas de oro?",
+      "answer_es": "Atalanta",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-66",
+      "question_en": "Who is the Egyptian god of reproduction and lettuce?",
+      "answer_en": "Min",
+      "incorrect_en": [
+        "Menu",
+        "Mut",
+        "Meret"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Qué dios egipcio estaba asociado con la fertilidad y la lechuga?",
+      "answer_es": "Min",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-67",
+      "question_en": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+      "answer_en": "Yggdrasil",
+      "incorrect_en": [
+        "Ymir",
+        "Tree of the Earth",
+        "Odin's Roots"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Cómo se llama el árbol del mundo de la mitología nórdica?",
+      "answer_es": "Yggdrasil",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-68",
+      "question_en": "In Greek Mythology, who was the daughter of King Minos?",
+      "answer_en": "Ariadne",
+      "incorrect_en": [
+        "Athena",
+        "Ariel",
+        "Alana"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Qué hija del rey Minos ayudó a Teseo a salir del laberinto?",
+      "answer_es": "Ariadna",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-70",
+      "question_en": "Who is the father of Icarus, who flew too close to the sun?",
+      "answer_en": "Daedalus",
+      "incorrect_en": [
+        "Minos",
+        "Perseus",
+        "Zeus"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Quién era el padre de Ícaro?",
+      "answer_es": "Dédalo",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-20-71",
+      "question_en": "In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?",
+      "answer_en": "Spider",
+      "incorrect_en": [
+        "Wild dog",
+        "Monkey",
+        "Crocodile"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "mitologia",
+      "subcategory": "mitologia",
+      "keep": true,
+      "question_es": "¿Qué forma animal adopta Anansi en las tradiciones de África occidental?",
+      "answer_es": "araña",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-18-35",
+      "question_en": "When Gmail first launched, how much storage did it provide for your email?",
+      "answer_en": "1GB",
+      "incorrect_en": [
+        "512MB",
+        "5GB",
+        "Unlimited"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "tecnologia",
+      "subcategory": "informatica",
+      "keep": true,
+      "question_es": "¿Cuánto almacenamiento ofrecía Gmail cuando se lanzó?",
+      "answer_es": "1 GB",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-18-36",
+      "question_en": "What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?",
+      "answer_en": "Coffee Lake",
+      "incorrect_en": [
+        "Sandy Bridge",
+        "Skylake",
+        "Broadwell"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "tecnologia",
+      "subcategory": "informatica",
+      "keep": true,
+      "question_es": "¿Cuál fue el nombre en clave de una microarquitectura Intel Core de octava generación lanzada en 2017?",
+      "answer_es": "Coffee Lake",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-18-38",
+      "question_en": "What does the acronym CDN stand for in terms of networking?",
+      "answer_en": "Content Delivery Network",
+      "incorrect_en": [
+        "Content Distribution Network",
+        "Computational Data Network",
+        "Compressed Data Network"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "tecnologia",
+      "subcategory": "informatica",
+      "keep": true,
+      "question_es": "¿Qué significan las siglas CDN en redes informáticas?",
+      "answer_es": "Content Delivery Network",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-18-39",
+      "question_en": "What is the commonly used keyboard shortcut for the 'Copy' function on Windows OS?",
+      "answer_en": "Ctrl + C",
+      "incorrect_en": [
+        "Ctrl + X",
+        "Alt + C",
+        "Alt + X"
+      ],
+      "difficulty": "ZWFzeQ==",
+      "category": "tecnologia",
+      "subcategory": "informatica",
+      "keep": true,
+      "question_es": "¿Cuál es el atajo de teclado habitual para copiar en Windows?",
+      "answer_es": "Ctrl+C",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-18-40",
+      "question_en": "Approximately how many Apple I personal computers were created?",
+      "answer_en": "200",
+      "incorrect_en": [
+        "100",
+        "500",
+        "1000"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "tecnologia",
+      "subcategory": "informatica",
+      "keep": true,
+      "question_es": "¿Aproximadamente cuántas computadoras Apple I se fabricaron?",
+      "answer_es": "doscientas",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-18-41",
+      "question_en": "What is known as \"the brain\" of the Computer?",
+      "answer_en": "Central Processing Unit",
+      "incorrect_en": [
+        "Motherboard",
+        "Graphics Processing Unit",
+        "Keyboard"
+      ],
+      "difficulty": "bWVkaXVt",
+      "category": "tecnologia",
+      "subcategory": "informatica",
+      "keep": true,
+      "question_es": "¿Qué componente se conoce coloquialmente como el cerebro de la computadora?",
+      "answer_es": "unidad central de procesamiento",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-18-43",
+      "question_en": "What type of sound chip does the Super Nintendo Entertainment System (SNES) have?",
+      "answer_en": "ADPCM Sampler",
+      "incorrect_en": [
+        "FM Synthesizer",
+        "Programmable Sound Generator (PSG)",
+        "PCM Sampler"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "tecnologia",
+      "subcategory": "informatica",
+      "keep": true,
+      "question_es": "¿Qué técnica de muestreo utiliza el chip de sonido de la Super Nintendo?",
+      "answer_es": "ADPCM",
+      "editorial_review": "manual"
+    },
+    {
+      "id": "opentdb-18-44",
+      "question_en": "Who is the original author of the realtime physics engine called PhysX?",
+      "answer_en": "NovodeX",
+      "incorrect_en": [
+        "Ageia",
+        "Nvidia",
+        "AMD"
+      ],
+      "difficulty": "aGFyZA==",
+      "category": "tecnologia",
+      "subcategory": "informatica",
+      "keep": true,
+      "question_es": "¿Qué empresa desarrolló originalmente el motor de física PhysX?",
+      "answer_es": "NovodeX",
+      "editorial_review": "manual"
+    }
+  ]
+}

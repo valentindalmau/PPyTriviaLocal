@@ -1,0 +1,1 @@
+{"provider":"json","edition":"23","release":"test","expected_entries":2,"entries":[{"lemma":"a","homograph_number":1,"senses":[{"definition":"uno"}]},{"lemma":"a","homograph_number":2,"senses":[{"definition":"dos"},{"definition":"tres"}]}]}

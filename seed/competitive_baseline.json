@@ -1,0 +1,2168 @@
+{
+  "format": "cultura-local-competitive",
+  "version": 2,
+  "description": "Bloques de estudio de listas, asociaciones y cronologías canónicas.",
+  "challenges": [
+    {
+      "key": "chronology_europe",
+      "mode": "chronology",
+      "title": "Europa: del mundo antiguo al contemporáneo",
+      "prompt": "Ordená estos acontecimientos del más antiguo al más reciente.",
+      "category": "cultura_general",
+      "difficulty": 3,
+      "payload": {
+        "items": [
+          {
+            "id": "milan",
+            "label": "Edicto de Milán"
+          },
+          {
+            "id": "magna_carta",
+            "label": "Carta Magna"
+          },
+          {
+            "id": "tordesillas",
+            "label": "Tratado de Tordesillas"
+          },
+          {
+            "id": "westfalia",
+            "label": "Paz de Westfalia"
+          },
+          {
+            "id": "waterloo",
+            "label": "Batalla de Waterloo"
+          }
+        ]
+      },
+      "solution": [
+        "milan",
+        "magna_carta",
+        "tordesillas",
+        "westfalia",
+        "waterloo"
+      ],
+      "explanation": "313 → 1215 → 1494 → 1648 → 1815."
+    },
+    {
+      "key": "association_provincias_1",
+      "mode": "association",
+      "title": "Provincias y capitales argentinas · bloque 1",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "argentina",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Buenos Aires"
+          },
+          {
+            "id": "l1",
+            "label": "Catamarca"
+          },
+          {
+            "id": "l2",
+            "label": "Chaco"
+          },
+          {
+            "id": "l3",
+            "label": "Chubut"
+          },
+          {
+            "id": "l4",
+            "label": "Córdoba"
+          },
+          {
+            "id": "l5",
+            "label": "Corrientes"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Corrientes"
+          },
+          {
+            "id": "r1",
+            "label": "Córdoba"
+          },
+          {
+            "id": "r2",
+            "label": "Rawson"
+          },
+          {
+            "id": "r3",
+            "label": "Resistencia"
+          },
+          {
+            "id": "r4",
+            "label": "San Fernando del Valle de Catamarca"
+          },
+          {
+            "id": "r5",
+            "label": "La Plata"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_provincias_2",
+      "mode": "association",
+      "title": "Provincias y capitales argentinas · bloque 2",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "argentina",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Entre Ríos"
+          },
+          {
+            "id": "l1",
+            "label": "Formosa"
+          },
+          {
+            "id": "l2",
+            "label": "Jujuy"
+          },
+          {
+            "id": "l3",
+            "label": "La Pampa"
+          },
+          {
+            "id": "l4",
+            "label": "La Rioja"
+          },
+          {
+            "id": "l5",
+            "label": "Mendoza"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Mendoza"
+          },
+          {
+            "id": "r1",
+            "label": "La Rioja"
+          },
+          {
+            "id": "r2",
+            "label": "Santa Rosa"
+          },
+          {
+            "id": "r3",
+            "label": "San Salvador de Jujuy"
+          },
+          {
+            "id": "r4",
+            "label": "Formosa"
+          },
+          {
+            "id": "r5",
+            "label": "Paraná"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_provincias_3",
+      "mode": "association",
+      "title": "Provincias y capitales argentinas · bloque 3",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "argentina",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Misiones"
+          },
+          {
+            "id": "l1",
+            "label": "Neuquén"
+          },
+          {
+            "id": "l2",
+            "label": "Río Negro"
+          },
+          {
+            "id": "l3",
+            "label": "Salta"
+          },
+          {
+            "id": "l4",
+            "label": "San Juan"
+          },
+          {
+            "id": "l5",
+            "label": "San Luis"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "San Luis"
+          },
+          {
+            "id": "r1",
+            "label": "San Juan"
+          },
+          {
+            "id": "r2",
+            "label": "Salta"
+          },
+          {
+            "id": "r3",
+            "label": "Viedma"
+          },
+          {
+            "id": "r4",
+            "label": "Neuquén"
+          },
+          {
+            "id": "r5",
+            "label": "Posadas"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_provincias_4",
+      "mode": "association",
+      "title": "Provincias y capitales argentinas · bloque 4",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "argentina",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Santa Cruz"
+          },
+          {
+            "id": "l1",
+            "label": "Santa Fe"
+          },
+          {
+            "id": "l2",
+            "label": "Santiago del Estero"
+          },
+          {
+            "id": "l3",
+            "label": "Tierra del Fuego"
+          },
+          {
+            "id": "l4",
+            "label": "Tucumán"
+          },
+          {
+            "id": "l5",
+            "label": "Ciudad Autónoma de Buenos Aires"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Buenos Aires"
+          },
+          {
+            "id": "r1",
+            "label": "San Miguel de Tucumán"
+          },
+          {
+            "id": "r2",
+            "label": "Ushuaia"
+          },
+          {
+            "id": "r3",
+            "label": "Santiago del Estero"
+          },
+          {
+            "id": "r4",
+            "label": "Santa Fe"
+          },
+          {
+            "id": "r5",
+            "label": "Río Gallegos"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_sudamerica_1",
+      "mode": "association",
+      "title": "Países y capitales de Sudamérica · bloque 1",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "geografia",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Argentina"
+          },
+          {
+            "id": "l1",
+            "label": "Bolivia"
+          },
+          {
+            "id": "l2",
+            "label": "Brasil"
+          },
+          {
+            "id": "l3",
+            "label": "Chile"
+          },
+          {
+            "id": "l4",
+            "label": "Colombia"
+          },
+          {
+            "id": "l5",
+            "label": "Ecuador"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Quito"
+          },
+          {
+            "id": "r1",
+            "label": "Bogotá"
+          },
+          {
+            "id": "r2",
+            "label": "Santiago"
+          },
+          {
+            "id": "r3",
+            "label": "Brasilia"
+          },
+          {
+            "id": "r4",
+            "label": "Sucre (capital constitucional)"
+          },
+          {
+            "id": "r5",
+            "label": "Buenos Aires"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_sudamerica_2",
+      "mode": "association",
+      "title": "Países y capitales de Sudamérica · bloque 2",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "geografia",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Guyana"
+          },
+          {
+            "id": "l1",
+            "label": "Paraguay"
+          },
+          {
+            "id": "l2",
+            "label": "Perú"
+          },
+          {
+            "id": "l3",
+            "label": "Surinam"
+          },
+          {
+            "id": "l4",
+            "label": "Uruguay"
+          },
+          {
+            "id": "l5",
+            "label": "Venezuela"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Caracas"
+          },
+          {
+            "id": "r1",
+            "label": "Montevideo"
+          },
+          {
+            "id": "r2",
+            "label": "Paramaribo"
+          },
+          {
+            "id": "r3",
+            "label": "Lima"
+          },
+          {
+            "id": "r4",
+            "label": "Asunción"
+          },
+          {
+            "id": "r5",
+            "label": "Georgetown"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_autores_1",
+      "mode": "association",
+      "title": "Autores y obras canónicas · bloque 1",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "literatura",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Miguel de Cervantes"
+          },
+          {
+            "id": "l1",
+            "label": "Jorge Luis Borges"
+          },
+          {
+            "id": "l2",
+            "label": "Julio Cortázar"
+          },
+          {
+            "id": "l3",
+            "label": "Gabriel García Márquez"
+          },
+          {
+            "id": "l4",
+            "label": "Mario Vargas Llosa"
+          },
+          {
+            "id": "l5",
+            "label": "Isabel Allende"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "La casa de los espíritus"
+          },
+          {
+            "id": "r1",
+            "label": "La ciudad y los perros"
+          },
+          {
+            "id": "r2",
+            "label": "Cien años de soledad"
+          },
+          {
+            "id": "r3",
+            "label": "Rayuela"
+          },
+          {
+            "id": "r4",
+            "label": "Ficciones"
+          },
+          {
+            "id": "r5",
+            "label": "Don Quijote de la Mancha"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_autores_2",
+      "mode": "association",
+      "title": "Autores y obras canónicas · bloque 2",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "literatura",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Juan Rulfo"
+          },
+          {
+            "id": "l1",
+            "label": "Federico García Lorca"
+          },
+          {
+            "id": "l2",
+            "label": "William Shakespeare"
+          },
+          {
+            "id": "l3",
+            "label": "Dante Alighieri"
+          },
+          {
+            "id": "l4",
+            "label": "Homero"
+          },
+          {
+            "id": "l5",
+            "label": "Virgilio"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Eneida"
+          },
+          {
+            "id": "r1",
+            "label": "Odisea"
+          },
+          {
+            "id": "r2",
+            "label": "Divina comedia"
+          },
+          {
+            "id": "r3",
+            "label": "Hamlet"
+          },
+          {
+            "id": "r4",
+            "label": "La casa de Bernarda Alba"
+          },
+          {
+            "id": "r5",
+            "label": "Pedro Páramo"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_autores_3",
+      "mode": "association",
+      "title": "Autores y obras canónicas · bloque 3",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "literatura",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Jane Austen"
+          },
+          {
+            "id": "l1",
+            "label": "George Orwell"
+          },
+          {
+            "id": "l2",
+            "label": "Franz Kafka"
+          },
+          {
+            "id": "l3",
+            "label": "Fiódor Dostoievski"
+          },
+          {
+            "id": "l4",
+            "label": "León Tolstói"
+          },
+          {
+            "id": "l5",
+            "label": "Victor Hugo"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Los miserables"
+          },
+          {
+            "id": "r1",
+            "label": "Guerra y paz"
+          },
+          {
+            "id": "r2",
+            "label": "Crimen y castigo"
+          },
+          {
+            "id": "r3",
+            "label": "La metamorfosis"
+          },
+          {
+            "id": "r4",
+            "label": "1984"
+          },
+          {
+            "id": "r5",
+            "label": "Orgullo y prejuicio"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_autores_4",
+      "mode": "association",
+      "title": "Autores y obras canónicas · bloque 4",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "literatura",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "James Joyce"
+          },
+          {
+            "id": "l1",
+            "label": "Umberto Eco"
+          },
+          {
+            "id": "l2",
+            "label": "Mary Shelley"
+          },
+          {
+            "id": "l3",
+            "label": "Oscar Wilde"
+          },
+          {
+            "id": "l4",
+            "label": "Antoine de Saint-Exupéry"
+          },
+          {
+            "id": "l5",
+            "label": "Albert Camus"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "El extranjero"
+          },
+          {
+            "id": "r1",
+            "label": "El principito"
+          },
+          {
+            "id": "r2",
+            "label": "El retrato de Dorian Gray"
+          },
+          {
+            "id": "r3",
+            "label": "Frankenstein"
+          },
+          {
+            "id": "r4",
+            "label": "El nombre de la rosa"
+          },
+          {
+            "id": "r5",
+            "label": "Ulises"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_arte_1",
+      "mode": "association",
+      "title": "Artistas y obras canónicas · bloque 1",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "arte",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Leonardo da Vinci"
+          },
+          {
+            "id": "l1",
+            "label": "Miguel Ángel"
+          },
+          {
+            "id": "l2",
+            "label": "Rafael Sanzio"
+          },
+          {
+            "id": "l3",
+            "label": "Sandro Botticelli"
+          },
+          {
+            "id": "l4",
+            "label": "Diego Velázquez"
+          },
+          {
+            "id": "l5",
+            "label": "Francisco de Goya"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "El 3 de mayo en Madrid"
+          },
+          {
+            "id": "r1",
+            "label": "Las meninas"
+          },
+          {
+            "id": "r2",
+            "label": "El nacimiento de Venus"
+          },
+          {
+            "id": "r3",
+            "label": "La escuela de Atenas"
+          },
+          {
+            "id": "r4",
+            "label": "La creación de Adán"
+          },
+          {
+            "id": "r5",
+            "label": "La Gioconda"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_arte_2",
+      "mode": "association",
+      "title": "Artistas y obras canónicas · bloque 2",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "arte",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Rembrandt"
+          },
+          {
+            "id": "l1",
+            "label": "Johannes Vermeer"
+          },
+          {
+            "id": "l2",
+            "label": "Claude Monet"
+          },
+          {
+            "id": "l3",
+            "label": "Vincent van Gogh"
+          },
+          {
+            "id": "l4",
+            "label": "Edvard Munch"
+          },
+          {
+            "id": "l5",
+            "label": "Pablo Picasso"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Guernica"
+          },
+          {
+            "id": "r1",
+            "label": "El grito"
+          },
+          {
+            "id": "r2",
+            "label": "La noche estrellada"
+          },
+          {
+            "id": "r3",
+            "label": "Impresión, sol naciente"
+          },
+          {
+            "id": "r4",
+            "label": "La joven de la perla"
+          },
+          {
+            "id": "r5",
+            "label": "La ronda de noche"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_arte_3",
+      "mode": "association",
+      "title": "Artistas y obras canónicas · bloque 3",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "arte",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Salvador Dalí"
+          },
+          {
+            "id": "l1",
+            "label": "Frida Kahlo"
+          },
+          {
+            "id": "l2",
+            "label": "René Magritte"
+          },
+          {
+            "id": "l3",
+            "label": "Gustav Klimt"
+          },
+          {
+            "id": "l4",
+            "label": "Eugène Delacroix"
+          },
+          {
+            "id": "l5",
+            "label": "Grant Wood"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "American Gothic"
+          },
+          {
+            "id": "r1",
+            "label": "La libertad guiando al pueblo"
+          },
+          {
+            "id": "r2",
+            "label": "El beso"
+          },
+          {
+            "id": "r3",
+            "label": "La traición de las imágenes"
+          },
+          {
+            "id": "r4",
+            "label": "Las dos Fridas"
+          },
+          {
+            "id": "r5",
+            "label": "La persistencia de la memoria"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_ciencia_1",
+      "mode": "association",
+      "title": "Científicos y aportes · bloque 1",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "ciencia",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Isaac Newton"
+          },
+          {
+            "id": "l1",
+            "label": "Charles Darwin"
+          },
+          {
+            "id": "l2",
+            "label": "Gregor Mendel"
+          },
+          {
+            "id": "l3",
+            "label": "Louis Pasteur"
+          },
+          {
+            "id": "l4",
+            "label": "Dmitri Mendeléyev"
+          },
+          {
+            "id": "l5",
+            "label": "Alexander Fleming"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "penicilina"
+          },
+          {
+            "id": "r1",
+            "label": "tabla periódica"
+          },
+          {
+            "id": "r2",
+            "label": "pasteurización"
+          },
+          {
+            "id": "r3",
+            "label": "leyes de la herencia"
+          },
+          {
+            "id": "r4",
+            "label": "selección natural"
+          },
+          {
+            "id": "r5",
+            "label": "ley de gravitación universal"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_ciencia_2",
+      "mode": "association",
+      "title": "Científicos y aportes · bloque 2",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "ciencia",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Marie Curie"
+          },
+          {
+            "id": "l1",
+            "label": "Albert Einstein"
+          },
+          {
+            "id": "l2",
+            "label": "Nicolás Copérnico"
+          },
+          {
+            "id": "l3",
+            "label": "Johannes Kepler"
+          },
+          {
+            "id": "l4",
+            "label": "Robert Hooke"
+          },
+          {
+            "id": "l5",
+            "label": "Antoine Lavoisier"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "conservación de la masa"
+          },
+          {
+            "id": "r1",
+            "label": "término célula"
+          },
+          {
+            "id": "r2",
+            "label": "leyes del movimiento planetario"
+          },
+          {
+            "id": "r3",
+            "label": "modelo heliocéntrico"
+          },
+          {
+            "id": "r4",
+            "label": "relatividad"
+          },
+          {
+            "id": "r5",
+            "label": "radio y polonio"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_mitologia_1",
+      "mode": "association",
+      "title": "Dioses griegos y ámbitos · bloque 1",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "mitologia",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Zeus"
+          },
+          {
+            "id": "l1",
+            "label": "Hera"
+          },
+          {
+            "id": "l2",
+            "label": "Poseidón"
+          },
+          {
+            "id": "l3",
+            "label": "Deméter"
+          },
+          {
+            "id": "l4",
+            "label": "Atenea"
+          },
+          {
+            "id": "l5",
+            "label": "Apolo"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "música y profecía"
+          },
+          {
+            "id": "r1",
+            "label": "sabiduría"
+          },
+          {
+            "id": "r2",
+            "label": "agricultura"
+          },
+          {
+            "id": "r3",
+            "label": "mar"
+          },
+          {
+            "id": "r4",
+            "label": "matrimonio"
+          },
+          {
+            "id": "r5",
+            "label": "cielo y trueno"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_mitologia_2",
+      "mode": "association",
+      "title": "Dioses griegos y ámbitos · bloque 2",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "mitologia",
+      "difficulty": 3,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Artemisa"
+          },
+          {
+            "id": "l1",
+            "label": "Ares"
+          },
+          {
+            "id": "l2",
+            "label": "Afrodita"
+          },
+          {
+            "id": "l3",
+            "label": "Hefesto"
+          },
+          {
+            "id": "l4",
+            "label": "Hermes"
+          },
+          {
+            "id": "l5",
+            "label": "Dioniso"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "vino y teatro"
+          },
+          {
+            "id": "r1",
+            "label": "mensajeros y viajeros"
+          },
+          {
+            "id": "r2",
+            "label": "forja"
+          },
+          {
+            "id": "r3",
+            "label": "amor"
+          },
+          {
+            "id": "r4",
+            "label": "guerra"
+          },
+          {
+            "id": "r5",
+            "label": "caza"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_elementos_1",
+      "mode": "association",
+      "title": "Elementos y símbolos · bloque 1",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "ciencia",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Hidrógeno"
+          },
+          {
+            "id": "l1",
+            "label": "Carbono"
+          },
+          {
+            "id": "l2",
+            "label": "Nitrógeno"
+          },
+          {
+            "id": "l3",
+            "label": "Oxígeno"
+          },
+          {
+            "id": "l4",
+            "label": "Sodio"
+          },
+          {
+            "id": "l5",
+            "label": "Magnesio"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Mg"
+          },
+          {
+            "id": "r1",
+            "label": "Na"
+          },
+          {
+            "id": "r2",
+            "label": "O"
+          },
+          {
+            "id": "r3",
+            "label": "N"
+          },
+          {
+            "id": "r4",
+            "label": "C"
+          },
+          {
+            "id": "r5",
+            "label": "H"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_elementos_2",
+      "mode": "association",
+      "title": "Elementos y símbolos · bloque 2",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "ciencia",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Aluminio"
+          },
+          {
+            "id": "l1",
+            "label": "Silicio"
+          },
+          {
+            "id": "l2",
+            "label": "Fósforo"
+          },
+          {
+            "id": "l3",
+            "label": "Azufre"
+          },
+          {
+            "id": "l4",
+            "label": "Cloro"
+          },
+          {
+            "id": "l5",
+            "label": "Potasio"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "K"
+          },
+          {
+            "id": "r1",
+            "label": "Cl"
+          },
+          {
+            "id": "r2",
+            "label": "S"
+          },
+          {
+            "id": "r3",
+            "label": "P"
+          },
+          {
+            "id": "r4",
+            "label": "Si"
+          },
+          {
+            "id": "r5",
+            "label": "Al"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_elementos_3",
+      "mode": "association",
+      "title": "Elementos y símbolos · bloque 3",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "ciencia",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Calcio"
+          },
+          {
+            "id": "l1",
+            "label": "Hierro"
+          },
+          {
+            "id": "l2",
+            "label": "Cobre"
+          },
+          {
+            "id": "l3",
+            "label": "Plata"
+          },
+          {
+            "id": "l4",
+            "label": "Estaño"
+          },
+          {
+            "id": "l5",
+            "label": "Oro"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "Au"
+          },
+          {
+            "id": "r1",
+            "label": "Sn"
+          },
+          {
+            "id": "r2",
+            "label": "Ag"
+          },
+          {
+            "id": "r3",
+            "label": "Cu"
+          },
+          {
+            "id": "r4",
+            "label": "Fe"
+          },
+          {
+            "id": "r5",
+            "label": "Ca"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "association_elementos_4",
+      "mode": "association",
+      "title": "Elementos y símbolos · bloque 4",
+      "prompt": "Asociá cada elemento con su pareja correcta.",
+      "category": "ciencia",
+      "difficulty": 2,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Mercurio"
+          },
+          {
+            "id": "l1",
+            "label": "Plomo"
+          },
+          {
+            "id": "l2",
+            "label": "Tungsteno"
+          },
+          {
+            "id": "l3",
+            "label": "Uranio"
+          },
+          {
+            "id": "l4",
+            "label": "Bromo"
+          },
+          {
+            "id": "l5",
+            "label": "Yodo"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "I"
+          },
+          {
+            "id": "r1",
+            "label": "Br"
+          },
+          {
+            "id": "r2",
+            "label": "U"
+          },
+          {
+            "id": "r3",
+            "label": "W"
+          },
+          {
+            "id": "r4",
+            "label": "Pb"
+          },
+          {
+            "id": "r5",
+            "label": "Hg"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r5",
+        "l1": "r4",
+        "l2": "r3",
+        "l3": "r2",
+        "l4": "r1",
+        "l5": "r0"
+      },
+      "explanation": "Bloque de estudio estructurado: conviene recuperar el conjunto completo, no memorizar preguntas aisladas."
+    },
+    {
+      "key": "argentina_independencia",
+      "mode": "chronology",
+      "title": "Independencia argentina",
+      "prompt": "Ordená estos acontecimientos del más antiguo al más reciente.",
+      "category": "argentina",
+      "difficulty": 3,
+      "payload": {
+        "items": [
+          {
+            "id": "e0",
+            "label": "Batalla de Cepeda"
+          },
+          {
+            "id": "e1",
+            "label": "Declaración de la Independencia"
+          },
+          {
+            "id": "e2",
+            "label": "Asamblea del Año XIII"
+          },
+          {
+            "id": "e3",
+            "label": "Creación de la bandera"
+          },
+          {
+            "id": "e4",
+            "label": "Revolución de Mayo"
+          }
+        ]
+      },
+      "solution": [
+        "e4",
+        "e3",
+        "e2",
+        "e1",
+        "e0"
+      ],
+      "explanation": "1810: Revolución de Mayo → 1812: Creación de la bandera → 1813: Asamblea del Año XIII → 1816: Declaración de la Independencia → 1820: Batalla de Cepeda"
+    },
+    {
+      "key": "argentina_organizacion",
+      "mode": "chronology",
+      "title": "Organización nacional argentina",
+      "prompt": "Ordená estos acontecimientos del más antiguo al más reciente.",
+      "category": "argentina",
+      "difficulty": 3,
+      "payload": {
+        "items": [
+          {
+            "id": "e0",
+            "label": "Ley 1420"
+          },
+          {
+            "id": "e1",
+            "label": "Federalización de Buenos Aires"
+          },
+          {
+            "id": "e2",
+            "label": "Presidencia de Bartolomé Mitre"
+          },
+          {
+            "id": "e3",
+            "label": "Constitución Nacional"
+          },
+          {
+            "id": "e4",
+            "label": "Batalla de Caseros"
+          }
+        ]
+      },
+      "solution": [
+        "e4",
+        "e3",
+        "e2",
+        "e1",
+        "e0"
+      ],
+      "explanation": "1852: Batalla de Caseros → 1853: Constitución Nacional → 1862: Presidencia de Bartolomé Mitre → 1880: Federalización de Buenos Aires → 1884: Ley 1420"
+    },
+    {
+      "key": "mundo_antiguo",
+      "mode": "chronology",
+      "title": "Mundo antiguo",
+      "prompt": "Ordená estos acontecimientos del más antiguo al más reciente.",
+      "category": "historia",
+      "difficulty": 3,
+      "payload": {
+        "items": [
+          {
+            "id": "e0",
+            "label": "Erupción del Vesubio que sepultó Pompeya"
+          },
+          {
+            "id": "e1",
+            "label": "Inicio del Imperio romano"
+          },
+          {
+            "id": "e2",
+            "label": "Ascenso de Alejandro Magno"
+          },
+          {
+            "id": "e3",
+            "label": "Batalla de Maratón"
+          },
+          {
+            "id": "e4",
+            "label": "Fundación tradicional de Roma"
+          }
+        ]
+      },
+      "solution": [
+        "e4",
+        "e3",
+        "e2",
+        "e1",
+        "e0"
+      ],
+      "explanation": "-0753: Fundación tradicional de Roma → -0490: Batalla de Maratón → -0336: Ascenso de Alejandro Magno → -0027: Inicio del Imperio romano → 0079: Erupción del Vesubio que sepultó Pompeya"
+    },
+    {
+      "key": "mundo_medieval",
+      "mode": "chronology",
+      "title": "Edad Media",
+      "prompt": "Ordená estos acontecimientos del más antiguo al más reciente.",
+      "category": "historia",
+      "difficulty": 3,
+      "payload": {
+        "items": [
+          {
+            "id": "e0",
+            "label": "Caída de Constantinopla"
+          },
+          {
+            "id": "e1",
+            "label": "Carta Magna"
+          },
+          {
+            "id": "e2",
+            "label": "Conquista normanda de Inglaterra"
+          },
+          {
+            "id": "e3",
+            "label": "Coronación imperial de Carlomagno"
+          },
+          {
+            "id": "e4",
+            "label": "Caída del Imperio romano de Occidente"
+          }
+        ]
+      },
+      "solution": [
+        "e4",
+        "e3",
+        "e2",
+        "e1",
+        "e0"
+      ],
+      "explanation": "0476: Caída del Imperio romano de Occidente → 0800: Coronación imperial de Carlomagno → 1066: Conquista normanda de Inglaterra → 1215: Carta Magna → 1453: Caída de Constantinopla"
+    },
+    {
+      "key": "mundo_moderno",
+      "mode": "chronology",
+      "title": "Edad Moderna",
+      "prompt": "Ordená estos acontecimientos del más antiguo al más reciente.",
+      "category": "historia",
+      "difficulty": 3,
+      "payload": {
+        "items": [
+          {
+            "id": "e0",
+            "label": "Revolución francesa"
+          },
+          {
+            "id": "e1",
+            "label": "Independencia de Estados Unidos"
+          },
+          {
+            "id": "e2",
+            "label": "Paz de Westfalia"
+          },
+          {
+            "id": "e3",
+            "label": "Inicio de la Reforma protestante"
+          },
+          {
+            "id": "e4",
+            "label": "Llegada de Colón a América"
+          }
+        ]
+      },
+      "solution": [
+        "e4",
+        "e3",
+        "e2",
+        "e1",
+        "e0"
+      ],
+      "explanation": "1492: Llegada de Colón a América → 1517: Inicio de la Reforma protestante → 1648: Paz de Westfalia → 1776: Independencia de Estados Unidos → 1789: Revolución francesa"
+    },
+    {
+      "key": "mundo_contemporaneo",
+      "mode": "chronology",
+      "title": "Mundo contemporáneo",
+      "prompt": "Ordená estos acontecimientos del más antiguo al más reciente.",
+      "category": "historia",
+      "difficulty": 3,
+      "payload": {
+        "items": [
+          {
+            "id": "e0",
+            "label": "Caída del Muro de Berlín"
+          },
+          {
+            "id": "e1",
+            "label": "Fin de la Segunda Guerra Mundial"
+          },
+          {
+            "id": "e2",
+            "label": "Crac de Wall Street"
+          },
+          {
+            "id": "e3",
+            "label": "Inicio de la Primera Guerra Mundial"
+          },
+          {
+            "id": "e4",
+            "label": "Batalla de Waterloo"
+          }
+        ]
+      },
+      "solution": [
+        "e4",
+        "e3",
+        "e2",
+        "e1",
+        "e0"
+      ],
+      "explanation": "1815: Batalla de Waterloo → 1914: Inicio de la Primera Guerra Mundial → 1929: Crac de Wall Street → 1945: Fin de la Segunda Guerra Mundial → 1989: Caída del Muro de Berlín"
+    },
+    {
+      "key": "ciencia_moderna",
+      "mode": "chronology",
+      "title": "Hitos de la ciencia moderna",
+      "prompt": "Ordená estos acontecimientos del más antiguo al más reciente.",
+      "category": "ciencia",
+      "difficulty": 3,
+      "payload": {
+        "items": [
+          {
+            "id": "e0",
+            "label": "Artículos del annus mirabilis de Einstein"
+          },
+          {
+            "id": "e1",
+            "label": "Tabla periódica de Mendeléyev"
+          },
+          {
+            "id": "e2",
+            "label": "Publicación de El origen de las especies"
+          },
+          {
+            "id": "e3",
+            "label": "Publicación de los Principia de Newton"
+          },
+          {
+            "id": "e4",
+            "label": "Publicación de De revolutionibus de Copérnico"
+          }
+        ]
+      },
+      "solution": [
+        "e4",
+        "e3",
+        "e2",
+        "e1",
+        "e0"
+      ],
+      "explanation": "1543: Publicación de De revolutionibus de Copérnico → 1687: Publicación de los Principia de Newton → 1859: Publicación de El origen de las especies → 1869: Tabla periódica de Mendeléyev → 1905: Artículos del annus mirabilis de Einstein"
+    },
+    {
+      "key": "contrast_venal_venial",
+      "mode": "contrast",
+      "title": "Venal frente a venial",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Que se deja sobornar"
+          },
+          {
+            "id": "l1",
+            "label": "Leve o perdonable"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "venial"
+          },
+          {
+            "id": "r1",
+            "label": "venal"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_aptitud_actitud",
+      "mode": "contrast",
+      "title": "Aptitud frente a actitud",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Capacidad para realizar una tarea"
+          },
+          {
+            "id": "l1",
+            "label": "Disposición de ánimo manifestada"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "actitud"
+          },
+          {
+            "id": "r1",
+            "label": "aptitud"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_absorber_absolver",
+      "mode": "contrast",
+      "title": "Absorber frente a absolver",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Atraer o retener una sustancia"
+          },
+          {
+            "id": "l1",
+            "label": "Declarar libre de responsabilidad"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "absolver"
+          },
+          {
+            "id": "r1",
+            "label": "absorber"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_espiar_expiar",
+      "mode": "contrast",
+      "title": "Espiar frente a expiar",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Observar ocultamente"
+          },
+          {
+            "id": "l1",
+            "label": "Borrar una culpa mediante una pena"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "expiar"
+          },
+          {
+            "id": "r1",
+            "label": "espiar"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_infringir_infligir",
+      "mode": "contrast",
+      "title": "Infringir frente a infligir",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Quebrantar una norma"
+          },
+          {
+            "id": "l1",
+            "label": "Causar un daño o imponer un castigo"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "infligir"
+          },
+          {
+            "id": "r1",
+            "label": "infringir"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_asequible_accesible",
+      "mode": "contrast",
+      "title": "Asequible frente a accesible",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Que puede conseguirse o pagarse"
+          },
+          {
+            "id": "l1",
+            "label": "De fácil acceso o trato"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "accesible"
+          },
+          {
+            "id": "r1",
+            "label": "asequible"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_adicion_adiccion",
+      "mode": "contrast",
+      "title": "Adición frente a adicción",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Acción de agregar o sumar"
+          },
+          {
+            "id": "l1",
+            "label": "Dependencia de una sustancia o actividad"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "adicción"
+          },
+          {
+            "id": "r1",
+            "label": "adición"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_casual_causal",
+      "mode": "contrast",
+      "title": "Casual frente a causal",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Que sucede por azar"
+          },
+          {
+            "id": "l1",
+            "label": "Relacionado con la causa"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "causal"
+          },
+          {
+            "id": "r1",
+            "label": "casual"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_perjuicio_prejuicio",
+      "mode": "contrast",
+      "title": "Perjuicio frente a prejuicio",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "vocabulario",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Daño material o moral"
+          },
+          {
+            "id": "l1",
+            "label": "Juicio previo sin conocimiento suficiente"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "prejuicio"
+          },
+          {
+            "id": "r1",
+            "label": "perjuicio"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    },
+    {
+      "key": "contrast_atomicidad_idempotencia",
+      "mode": "contrast",
+      "title": "Atomicidad frente a idempotencia",
+      "prompt": "Elegí el concepto correcto para cada definición.",
+      "category": "tecnologia",
+      "difficulty": 4,
+      "payload": {
+        "left": [
+          {
+            "id": "l0",
+            "label": "Se completa entera o se revierte"
+          },
+          {
+            "id": "l1",
+            "label": "Repetirla no agrega nuevos efectos"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "label": "idempotencia"
+          },
+          {
+            "id": "r1",
+            "label": "atomicidad"
+          }
+        ]
+      },
+      "solution": {
+        "l0": "r1",
+        "l1": "r0"
+      },
+      "explanation": "Contraste deliberado de términos cercanos para evitar confusiones."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"""cultura-local application."""
+
